@@ -1,0 +1,17 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/open-intercom-proto",
+    "crates/open-intercom-core",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+license = "Apache-2.0"
+
+[workspace.dependencies]
+serde = { version = "1.0", features = ["derive"] }
+postcard = { version = "1.1", features = ["alloc"] }
+thiserror = "2.0"
+log = "0.4"

@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Base dark / AMOLED stack (matching PulsarNav) -->
+    <color name="amoled_background">#000000</color>
+    <color name="amoled_surface">#0F1117</color>
+    <color name="amoled_card">#0A0A0C</color>
+    <color name="amoled_border">#383844</color>
+    <color name="amoled_primary">#F8FAFC</color>
+    <color name="amoled_accent">#FFFFFF</color>
+    <color name="amoled_subtle">#141418</color>
+    <color name="amoled_btn_border">#383844</color>
+
+    <color name="dark_surface">#111827</color>
+    <color name="dark_elevated">#252D3D</color>
+    <color name="dark_border">#2D3748</color>
+    <color name="dark_text_primary">#F1F5F9</color>
+
+    <!-- Typography -->
+    <color name="text_primary">#F1F5F9</color>
+    <color name="text_secondary">#94A3B8</color>
+    <color name="text_tertiary">#64748B</color>
+    <color name="on_primary">#FFFFFF</color>
+
+    <!-- Status -->
+    <color name="status_connected">#22C55E</color>
+    <color name="status_scanning">#F59E0B</color>
+    <color name="status_disconnected">#9E1B32</color>
+
+    <!-- Accent: Stealth (default matching PulsarNav screenshot) -->
+    <color name="stealth_primary">#475569</color>
+    <color name="stealth_accent">#94A3B8</color>
+    <color name="stealth_subtle">#1E293B</color>
+    <color name="stealth_border">#334155</color>
+
+    <!-- Accent: Wine Red -->
+    <color name="wine_red">#9E1B32</color>
+    <color name="wine_red_light">#C92A45</color>
+    <color name="wine_red_subtle">#2C1218</color>
+    <color name="wine_red_border">#541B26</color>
+
+    <!-- Accent: Amber -->
+    <color name="amber_primary">#D97706</color>
+    <color name="amber_accent">#F59E0B</color>
+    <color name="amber_subtle">#2E1E08</color>
+    <color name="amber_border">#5C3D10</color>
+
+    <!-- Accent: Mint -->
+    <color name="mint_primary">#059669</color>
+    <color name="mint_accent">#10B981</color>
+    <color name="mint_subtle">#0D2E21</color>
+    <color name="mint_border">#134E35</color>
+
+    <!-- Accent: Blue -->
+    <color name="blue_primary">#0284C7</color>
+    <color name="blue_accent">#38BDF8</color>
+    <color name="blue_subtle">#0C253B</color>
+    <color name="blue_border">#144566</color>
+</resources>

@@ -1,0 +1,19 @@
+# Rust
+target/
+Cargo.lock
+
+# Android / Gradle
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+android/.idea/
+*.iml
+*.apk
+*.aab
+*.so
+
+# OS / Editor
+.DS_Store
+*.swp
+.vscode/

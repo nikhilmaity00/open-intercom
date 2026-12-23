@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="screen_padding_horizontal">16dp</dimen>
+    <dimen name="screen_padding_top">12dp</dimen>
+    <dimen name="screen_padding_bottom">24dp</dimen>
+
+    <dimen name="card_corner_radius">16dp</dimen>
+    <dimen name="card_corner_radius_small">12dp</dimen>
+    <dimen name="card_stroke_width">1dp</dimen>
+    <dimen name="card_padding">16dp</dimen>
+    <dimen name="card_margin_bottom">12dp</dimen>
+
+    <dimen name="btn_height_primary">56dp</dimen>
+    <dimen name="btn_height_glove_hero">120dp</dimen>
+    <dimen name="btn_height_secondary">48dp</dimen>
+    <dimen name="btn_corner_radius">12dp</dimen>
+</resources>

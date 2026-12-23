@@ -1,0 +1,20 @@
+[package]
+name = "open-intercom-core"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+open-intercom-proto = { path = "../open-intercom-proto" }
+serde.workspace = true
+postcard.workspace = true
+thiserror.workspace = true
+log.workspace = true
+jni = "0.21"
+getrandom = "0.2"
+
+[target.'cfg(target_os = "android")'.dependencies]
+android_logger = "0.14"
